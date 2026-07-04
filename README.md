@@ -2,7 +2,7 @@
 <h3 align="center">Frontend Developer from México, crafting clean and performant web interfaces</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2DA0F0&center=true&vCenter=true&width=440&lines=Building+scalable+frontend+experiences;React+%2B+TypeScript+enthusiast;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2DA0F0&center=true&vCenter=true&width=480&lines=Building+scalable+frontend+experiences;React+%2B+TypeScript+enthusiast;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </p>
 
 ---
