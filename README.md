@@ -9,11 +9,11 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently working on **[Project/Company Name — e.g., freelance frontend projects]**
-- 🌱 I'm currently learning **[e.g., Next.js, Rust, or advanced TypeScript patterns]**
-- 💬 Ask me about **React, TypeScript, Node.js, and building clean UI systems**
-- ⚡ Fun fact: **[e.g., I optimized a client's app load time by 40%]**
-- 📫 Reach me at **[your-email@example.com]**
+- 🔭 I'm currently working on **[Freelance frontend projects]**
+- 🌱 I'm currently learning **[Fundamentals of Software Architecture]**
+- 💬 Ask me about **React, JavaScript, Node.js, and building clean UI systems**
+- ⚡ Fun fact: **[I tried to implement a project for education in Mexico, but the director said "NO."]**
+- 📫 Reach me at **[Coming soon]**
 
 ---
 
@@ -45,9 +45,9 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **[Project 1 Name]** | [Brief description — e.g., A responsive e-commerce dashboard with real-time inventory tracking] | React, TypeScript, TailwindCSS |
-| **[Project 2 Name]** | [Brief description — e.g., REST API service handling 500+ daily requests] | Node.js, Express, PostgreSQL |
-| **[Project 3 Name]** | [Brief description] | Docker, React, Node.js |
+| **[Bit Storage]** | [Modular software for warehouse and inventory management] | React, TypeScript, TailwindCSS |
+| **[Bit Sales]** | [Modular sales management software] | Node.js, Express, PostgreSQL |
+| **[Bittalk]** | [Multi-platform automated response bots] | Docker, React, Node.js |
 
 ---
 
@@ -70,10 +70,10 @@
   <a href="https://linkedin.com/in/jesus-politron" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
-  <a href="[Your Portfolio URL]" target="_blank">
+  <a href="[Coming soon]" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" height="30"/>
   </a>
-  <a href="mailto:[your-email@example.com]" target="_blank">
+  <a href="mailto:[Coming soon]" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="30"/>
   </a>
 </p>
